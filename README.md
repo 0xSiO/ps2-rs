@@ -3,7 +3,7 @@
 [![crates.io](https://img.shields.io/crates/v/ps2.svg)](https://crates.io/crates/ps2)
 [![API docs](https://docs.rs/ps2/badge.svg)](https://docs.rs/ps2)
 
-A general PS/2 device driver for nightly Rust.
+A general PS/2 device driver written in Rust.
 
 ## Contributing
 

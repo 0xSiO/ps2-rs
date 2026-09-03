@@ -2,7 +2,7 @@
 name = "ps2"
 version = "0.2.0"
 edition = "2024"
-description = "A general PS/2 device driver for nightly Rust."
+description = "A general PS/2 device driver written in Rust."
 repository = "https://github.com/0xSiO/ps2-rs"
 license = "MPL-2.0"
 keywords = ["driver", "keyboard", "mouse", "no_std", "ps2"]
@@ -10,4 +10,4 @@ categories = ["hardware-support", "no-std"]
 
 [dependencies]
 bitflags = "2"
-x86_64 = "0.15"
+x86_64 = { version = "0.15", default-features = false, features = ["instructions"] }
