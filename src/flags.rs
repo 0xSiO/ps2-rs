@@ -1,6 +1,7 @@
 use bitflags::bitflags;
 
 bitflags! {
+    #[derive(PartialEq, Eq, Debug, Clone, Copy)]
     pub struct ControllerStatusFlags: u8 {
         /// Whether there is data available to read at port `0x60`.
         const OUTPUT_FULL        = 0b00000001;
@@ -24,6 +25,7 @@ bitflags! {
 }
 
 bitflags! {
+    #[derive(PartialEq, Eq, Debug, Clone, Copy)]
     pub struct ControllerConfigFlags: u8 {
         /// Whether the keyboard should trigger any interrupts.
         const ENABLE_KEYBOARD_INTERRUPT = 0b00000001;
@@ -42,6 +44,7 @@ bitflags! {
 }
 
 bitflags! {
+    #[derive(PartialEq, Eq, Debug, Clone, Copy)]
     pub struct InputPortFlags: u8 {
         /// Keyboard input data line.
         const KEYBOARD_DATA        = 0b00000001;
@@ -59,6 +62,7 @@ bitflags! {
 }
 
 bitflags! {
+    #[derive(PartialEq, Eq, Debug, Clone, Copy)]
     pub struct OutputPortFlags: u8 {
         /// Whether to reset the CPU.
         const SYSTEM_RESET       = 0b00000001;
@@ -80,6 +84,7 @@ bitflags! {
 }
 
 bitflags! {
+    #[derive(PartialEq, Eq, Debug, Clone, Copy)]
     pub struct TestPortFlags: u8 {
         const KEYBOARD_CLOCK = 0b01;
         const MOUSE_CLOCK    = 0b10;
@@ -87,6 +92,7 @@ bitflags! {
 }
 
 bitflags! {
+    #[derive(PartialEq, Eq, Debug, Clone, Copy)]
     pub struct KeyboardLedFlags: u8 {
         const SCROLL_LOCK = 0b001;
         const NUM_LOCK    = 0b010;
@@ -95,6 +101,7 @@ bitflags! {
 }
 
 bitflags! {
+    #[derive(PartialEq, Eq, Debug, Clone, Copy)]
     pub struct MouseStatusFlags: u8 {
         const RIGHT_BUTTON_PRESSED   = 0b00000001;
         const MIDDLE_BUTTON_PRESSED  = 0b00000010;
@@ -106,6 +113,7 @@ bitflags! {
 }
 
 bitflags! {
+    #[derive(PartialEq, Eq, Debug, Clone, Copy)]
     pub struct MouseMovementFlags: u8 {
         const LEFT_BUTTON_PRESSED   = 0b00000001;
         const RIGHT_BUTTON_PRESSED  = 0b00000010;

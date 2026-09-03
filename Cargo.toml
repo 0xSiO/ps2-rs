@@ -9,5 +9,5 @@ keywords = ["driver", "keyboard", "mouse", "no_std", "ps2"]
 categories = ["hardware-support", "no-std"]
 
 [dependencies]
-bitflags = "1"
+bitflags = "2"
 x86_64 = "0.15"
