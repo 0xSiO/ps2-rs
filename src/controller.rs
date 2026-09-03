@@ -62,7 +62,7 @@ impl Controller {
     /// Ensure that IO ports `0x60` and `0x64` are not accessed by any other code, and that only
     /// one `Controller` accesses those ports at any point in time.
     pub const unsafe fn new() -> Self {
-        Self::with_timeout(DEFAULT_TIMEOUT)
+        unsafe { Self::with_timeout(DEFAULT_TIMEOUT) }
     }
 
     /// Like `new`, but allows specifying an IO timeout, which is the number of times an IO

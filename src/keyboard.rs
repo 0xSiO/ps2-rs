@@ -1,8 +1,8 @@
 use crate::{
+    COMMAND_ACKNOWLEDGED, RESEND, SELF_TEST_FAILED, SELF_TEST_PASSED,
     controller::Controller,
     error::{ControllerError, KeyboardError},
     flags::KeyboardLedFlags,
-    COMMAND_ACKNOWLEDGED, RESEND, SELF_TEST_FAILED, SELF_TEST_PASSED,
 };
 
 pub use self::keyboard_type::KeyboardType;

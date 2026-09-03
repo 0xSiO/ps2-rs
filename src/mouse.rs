@@ -1,8 +1,8 @@
 use crate::{
+    COMMAND_ACKNOWLEDGED, RESEND, SELF_TEST_FAILED, SELF_TEST_PASSED,
     controller::Controller,
     error::MouseError,
     flags::{MouseMovementFlags, MouseStatusFlags},
-    COMMAND_ACKNOWLEDGED, RESEND, SELF_TEST_FAILED, SELF_TEST_PASSED,
 };
 
 pub use self::mouse_type::MouseType;
@@ -69,7 +69,7 @@ impl<'c> Mouse<'c> {
         self.controller.write_mouse(command as u8)?;
         self.check_response()?;
         if let Some(data) = data {
-            self.controller.write_data(data)?;
+            self.controller.write_mouse(data)?;
             self.check_response()?;
         }
         Ok(())
